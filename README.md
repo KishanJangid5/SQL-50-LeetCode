@@ -236,3 +236,5 @@ I am passionate about SQL, data analytics, database management, and backend deve
 **Thank you for visiting my repository!**
 
 </div>
+
+### 🚀 Learn. Practice. Improve. Repeat.
