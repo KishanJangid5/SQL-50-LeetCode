@@ -229,7 +229,7 @@ I am passionate about SQL, data analytics, database management, and backend deve
 
 <div align="center">
 
-### 🚀 Learn. Practice. Improve. Repeat.
+
 
 *Every query is a step toward becoming a better problem solver.*
 
